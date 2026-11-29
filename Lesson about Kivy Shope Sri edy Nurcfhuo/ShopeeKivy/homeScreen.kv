@@ -7,7 +7,7 @@
             orientation: 'vertical'
             size_hint_y: 0.9
 
-            #Header   
+            #------------------------------------------------------- Header   
             MDBoxLayout:
                 padding: 10
                 spacing: 2
@@ -59,7 +59,7 @@
                             theme_icon_color: "Custom"
                             icon_color: "white"        
 
-            #CREATE CARUSEL IMAGES    
+            #------------------------------------------------------- CREATE CARUSEL IMAGES    
             MDScrollView:
                 do_scroll_y: False
                 MDBoxLayout:
@@ -79,7 +79,7 @@
                     FitImage:
                         source: "images/5.jpg"                                
 
-            #CREATE ICON MENU LIKE SHOP OR BALANCE
+            #CREATE------------------------------------------------- ICON MENU LIKE SHOP OR BALANCE
             MDBoxLayout:
                 padding: 10
                 spacing: 10
@@ -132,7 +132,7 @@
                             text: "1 coin"
                             halign: 'center'
             
-
+#------------------------------------------------------------------------------- icon sectors
             MDBoxLayout:
                 size_hint_y: 0.4
                 padding: 5
@@ -217,7 +217,7 @@
 
                     MDLabel:
                         # text: "Shopping\n mall"
-                        text: "Shop-\n ping \n mall"
+                        text: "Bascet"
                         theme_text_color: "Custom"
                         text_color: "white"
                         font_size: 8
@@ -268,42 +268,41 @@
             Widget:
                 size_hint_y: None
                 height: dp(10)  
+#------------------------------------------------------------------------------- promo cards
+            MDScrollView:
+                do_scroll_y: False
+                do_scroll_x: True
 
-            # MDScrollView:
-            #     do_scroll_x: False
-            #CREATE IMAGE PROMO
-            #-------------------------------------------------- image Promo
-            MDBoxLayout:
-                size_hint_y: 0.9
-                padding: 10
-                spacing: 10
                 MDBoxLayout:
-                    radius: 20
-                    md_bg_color:"#ccc5c3"
-                    size_hint_x:  1.6
-                    padding: 0
-                    clip: True
+                    orientation: "horizontal"
+                    adaptive_width: True
+                    size_hint_y: 1
+                    spacing: dp(10)
+                    padding: dp(10)
 
-                    #CREATE IMAGE
-                    FitImage:
-                        source: "images/1.jpg"
-                        radius: [dp(20), dp(20), dp(20), dp(20)]
-            # #-------------------------------------------------- image Promo
-            # MDBoxLayout:
-            #     size_hint_y: 0.9
-            #     padding: 10
-            #     spacing: 10
-            #     MDBoxLayout:
-            #         radius: 20
-            #         md_bg_color:"#EE4C2E"
-            #         size_hint_x:  1.6
-            #         padding: 0
-            #         clip: True
+                    # PROMO IMAGE 1
+                    MDBoxLayout:
+                        size_hint_x: None
+                        width: dp(280)
+                        radius: 20
+                        md_bg_color: "#ccc5c3"
+                        clip: True
 
-            #         #CREATE IMAGE
-            #         FitImage:
-            #             source: "images/1.jpg"
-            #             radius: [dp(20), dp(20), dp(20), dp(20)]            
+                        FitImage:
+                            source: "images/1.jpg"
+                            radius: [dp(20), dp(20), dp(20), dp(20)]
+
+                    # PROMO IMAGE 2
+                    MDBoxLayout:
+                        size_hint_x: None
+                        width: dp(280)
+                        radius: 20
+                        md_bg_color: "#ccc5c3"
+                        clip: True
+
+                        FitImage:
+                            source: "images/1.jpg"
+                            radius: [dp(20), dp(20), dp(20), dp(20)]          
 
             
 
