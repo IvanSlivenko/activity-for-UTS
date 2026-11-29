@@ -120,4 +120,48 @@
                             #CREATE TEXT BALANCE
                             text: "1 coin"
                             halign: 'center'
-                            valign: 'middle'            
+                            valign: 'middle'
+            MDBoxLayout:
+                size_hint_x: 0.3
+                padding: 10
+                spacing: 2
+
+                MDBoxLayout:
+                    spacing: 12
+                    orientation: 'vertical'
+
+                    #CREATE 6 ICON
+                    MDIcon:
+                        icon: "store-outline"
+                        color:"#D1553E"
+
+                        #AND SET SIZE OF ICON
+                        font_size: 30
+                        pos_hint: {"center_x": 0.5, "center_y": 0.5}
+                    
+                    MDLabel:
+                        text: 'Home \n store'
+                        color: "white"
+                        font_size: 11
+                        halign: 'center'
+                            
+
+                MDBoxLayout:
+                    spacing: 12
+                    orientation: 'vertical'
+
+                    #CREATE 6 ICON
+                    MDIcon:
+                        icon: "apps"
+                        color:"#D15A19"
+
+                        #AND SET SIZE OF ICON
+                        font_size: 30
+                        pos_hint: {"center_x": 0.5, "center_y": 0.5}
+                    
+                    MDLabel:
+                        text: 'Apps'
+                        color: "white"
+                        font_size: 11
+                        halign: 'center'
+                                                
