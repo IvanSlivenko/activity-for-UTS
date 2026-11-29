@@ -25,6 +25,19 @@ class childApp(GridLayout):
         self.s_gender = TextInput()
         self.add_widget(self.s_gender)
 
+        self.press = Button(text="Click me")
+        self.press.bind(on_press = self.click_me)
+        self.add_widget(self.press)
+
+    def click_me(self, instance):
+        print("Name of student :"+self.s_name.text)
+        print("Marks of student :"+self.s_marks.text)
+        print("Gender of student :"+self.s_gender.text)
+
+        self.s_name.text=""
+        self.s_marks.text=""
+        self.s_gender.text=""
+
 class parentApp(App):
     def build(self):
         return childApp()

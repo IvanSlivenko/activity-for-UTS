@@ -1,0 +1,23 @@
+
+python -m venv .venv
+----------------------------------------------------- create virtual space
+source .venv/Scripts/activate
+
+pip install kivy kivymd
+
+pip install kvhot
+
+
+---------------------------------------------------- web resource:
+https://pictogrammers.com/library/mdi/
+
+search string == wallet
+
+
+---------------------------------------------------- start app
+kvhot  .
+
+------------------------------------------
+https://youtu.be/iQPQQfs3Suc
+------------------------------------------
+00 : 13 : 52

@@ -1,0 +1,123 @@
+<HomeScreen>:
+    # MDBoxLayout:
+    #     MDLabel:
+    #         text: "UmanProger"
+    MDScrollView:
+        MDBoxLayout:
+            orientation: 'vertical'
+            size_hint_y: 0.9
+
+            #Search area    
+            MDBoxLayout:
+                padding: 10
+                spacing: 2
+                size_hint_y: 0.3
+                md_bg_color: "orange"
+
+                #CREATE TEXTFIELD
+                MDTextField:
+                    size_hint_x: 0.4
+                    mode: "filled"
+                    background_color: "white"
+
+                    theme_text_color: "Custom"
+                    text_color_normal: "gray"
+                    text_color_focus: "black" 
+
+                    MDTextFieldHintText:
+                        text: "Search something"
+                        text_color_normal: "gray"
+                        text_color_focus: "black"
+
+                       
+
+                    
+
+                #CREATE 3 ICON RIGHT BUTTON
+                MDIconButton:
+                    icon: "heart"
+                    theme_icon_color: "Custom"
+                    icon_color: "white"
+
+                MDIconButton:
+                    icon: "chat"
+                    theme_icon_color: "Custom"
+                    icon_color: "white"
+
+                MDIconButton:
+                    icon: "bell-cog"
+                    theme_icon_color: "Custom"
+                    icon_color: "white"        
+
+            #CREATE CARUSEL IMAGES    
+            MDScrollView:
+                do_scroll_y: False
+                MDBoxLayout:
+                    size_hint_x: 4
+                    FitImage:
+                        source: "images/1.jpg"
+
+                    FitImage:
+                        source: "images/2.jpg"
+
+                    FitImage:
+                        source: "images/3.jpg"
+
+                    FitImage:
+                        source: "images/4.jpg"
+
+                    FitImage:
+                        source: "images/5.jpg"                                
+
+            #CREATE ICON MENU LIKE SHOP OR BALANCE
+            MDBoxLayout:
+                padding: 10
+                spacing: 10
+                size_hint_y: 0.3
+
+                #CREATE 3 CARD
+                #LIKE QRCODE
+                MDCard:
+                    size_hint_x: 0.4
+
+                    MDAnchorLayout:
+                        anchor_x: "center"
+                        anchor_y: "center"
+                        MDIcon:
+                            icon: "qrcode"
+                            halign: "center"
+                            valign: "middle"
+
+                #CREATE BALANCE
+                MDCard:
+                    elevation: 30
+                    MDBoxLayout:
+                        padding: 10
+                        MDIcon:
+                            icon: "wallet-outline"
+                            color: "green"
+                            halign: 'right'
+                            pos_hint: {"center_x" : 0.5,"center_y" : 0.5 }            
+
+                        MDLabel:
+                            #CREATE TEXT BALANCE
+                            text: "$ 100"
+                            halign: 'center'
+                            valign: 'middle'        
+
+                #CREATE -------------------------
+                MDCard:
+                    elevation: 30
+                    MDBoxLayout:
+                        padding: 10
+                        MDIcon:
+                            icon: "hand-coin"
+                            color: "orange"
+                            halign: 'right'
+                            pos_hint: {"center_x" : 0.5,"center_y" : 0.5 }            
+
+                        MDLabel:
+                            #CREATE TEXT BALANCE
+                            text: "1 coin"
+                            halign: 'center'
+                            valign: 'middle'            
