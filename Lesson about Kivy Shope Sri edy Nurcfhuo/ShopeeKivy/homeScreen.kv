@@ -7,47 +7,57 @@
             orientation: 'vertical'
             size_hint_y: 0.9
 
-            #Search area    
+            #Header   
             MDBoxLayout:
                 padding: 10
                 spacing: 2
                 size_hint_y: 0.3
                 md_bg_color: "orange"
+                MDBoxLayout:
+                    #CREATE TEXTFIELD
+                    MDTextField:
+                        size_hint_x: 0.3
+                        size_hint_y: 0.9
+                        mode: "filled"
+                        background_color: "white"
 
-                #CREATE TEXTFIELD
-                MDTextField:
-                    size_hint_x: 0.4
-                    mode: "filled"
-                    background_color: "white"
-
-                    theme_text_color: "Custom"
-                    text_color_normal: "gray"
-                    text_color_focus: "black" 
-
-                    MDTextFieldHintText:
-                        text: "Search something"
+                        theme_text_color: "Custom"
                         text_color_normal: "gray"
-                        text_color_focus: "black"
+                        text_color_focus: "black" 
 
-                       
-
-                    
+                        MDTextFieldHintText:
+                            text: "Search something"
+                            text_color_normal: "gray"
+                            text_color_focus: "black"
 
                 #CREATE 3 ICON RIGHT BUTTON
-                MDIconButton:
-                    icon: "heart"
-                    theme_icon_color: "Custom"
-                    icon_color: "white"
+                MDAnchorLayout:
+                    anchor_x: "left"
+                    anchor_y: "center"
 
-                MDIconButton:
-                    icon: "chat"
-                    theme_icon_color: "Custom"
-                    icon_color: "white"
 
-                MDIconButton:
-                    icon: "bell-cog"
-                    theme_icon_color: "Custom"
-                    icon_color: "white"        
+                    MDBoxLayout:
+                        orientation: "horizontal"
+                        padding: [dp(20), 0, 0, 0]
+                        adaptive_height: True
+                        size_hint_x: None
+                        width: dp(48)
+                        spacing: dp(10)
+
+                        MDIconButton:
+                            icon: "heart"
+                            theme_icon_color: "Custom"
+                            icon_color: "white"
+
+                        MDIconButton:
+                            icon: "chat"
+                            theme_icon_color: "Custom"
+                            icon_color: "white"
+
+                        MDIconButton:
+                            icon: "bell-cog"
+                            theme_icon_color: "Custom"
+                            icon_color: "white"        
 
             #CREATE CARUSEL IMAGES    
             MDScrollView:
@@ -74,6 +84,7 @@
                 padding: 10
                 spacing: 10
                 size_hint_y: 0.3
+                
 
                 #CREATE 3 CARD
                 #LIKE QRCODE
@@ -120,20 +131,24 @@
                             #CREATE TEXT BALANCE
                             text: "1 coin"
                             halign: 'center'
-                            valign: 'middle'
+            
+
             MDBoxLayout:
-                size_hint_x: 0.3
-                padding: 10
+                size_hint_y: 0.4
+                padding: 5
                 spacing: 2
 
+                #--------------------------------------------- 1
                 MDBoxLayout:
                     spacing: 12
                     orientation: 'vertical'
+                    size_hint_x: 1
 
                     #CREATE 6 ICON
                     MDIcon:
                         icon: "store-outline"
-                        color:"#D1553E"
+                        theme_icon_color: "Custom"
+                        icon_color: "#D1553E"
 
                         #AND SET SIZE OF ICON
                         font_size: 30
@@ -142,18 +157,21 @@
                     MDLabel:
                         text: 'Home \n store'
                         color: "white"
-                        font_size: 11
+                        font_size: 8
                         halign: 'center'
+                        valign: 'center'
+                        # pos_hint: {"center_x": 0.5, "center_y": 0.5}
                             
-
+                #--------------------------------------------- 2
                 MDBoxLayout:
                     spacing: 12
                     orientation: 'vertical'
+                    size_hint_x: 1
 
-                    #CREATE 6 ICON
                     MDIcon:
                         icon: "apps"
-                        color:"#D15A19"
+                        theme_icon_color: "Custom"
+                        color:"#19d1c2"
 
                         #AND SET SIZE OF ICON
                         font_size: 30
@@ -162,6 +180,131 @@
                     MDLabel:
                         text: 'Apps'
                         color: "white"
-                        font_size: 11
+                        font_size: 5
                         halign: 'center'
+                # #--------------------------------------------- 3    
+                MDBoxLayout:
+                    spacing: 12
+                    orientation: 'vertical'
+                    size_hint_x: 1
+
+                    MDIcon:
+                        icon: "basket"
+                        color:"#C9151C"
+
+                        #AND SET SIZE OF ICON
+                        font_size: 30
+                        pos_hint: {"center_x": 0.5, "center_y": 0.5}
+                    
+                    MDLabel:
+                        text: 'Shop'
+                        color: "white"
+                        font_size: 10
+                        halign: 'center'
+
+                #--------------------------------------------- 4    
+                MDBoxLayout:
+                    spacing: 2
+                    orientation: 'vertical'
+                    size_hint_x: 1
+
+                    MDIcon:
+                        icon: "cart-outline"
+                        theme_text_color: "Custom"
+                        text_color: "#C9151C"
+                        font_size: 30
+                        pos_hint: {"center_x": 0.5, "center_y": 0.5}
+
+                    MDLabel:
+                        # text: "Shopping\n mall"
+                        text: "Shop-\n ping \n mall"
+                        theme_text_color: "Custom"
+                        text_color: "white"
+                        font_size: 8
+                        halign: "center"
+                        valign: "center"
+
+                #--------------------------------------------- 5
+                MDBoxLayout:
+                    spacing: 12
+                    orientation: 'vertical'
+                    size_hint_x: 1
+
+
+                    MDIcon:
+                        icon: "hanger"
+                        color:"#449ED0"
+
+                        #AND SET SIZE OF ICON
+                        font_size: 30
+                        pos_hint: {"center_x": 0.5, "center_y": 0.5}
+                    
+                    MDLabel:
+                        text: 'Clothes'
+                        color: "white"
+                        font_size: 10
+                        halign: 'center'                    
                                                 
+                
+                #--------------------------------------------- 6    
+                MDBoxLayout:
+                    spacing: 12
+                    orientation: 'vertical'
+                    size_hint_x: 1
+
+                    MDIcon:
+                        icon: "account-group"
+                        color:"#e0b013"
+
+                        #AND SET SIZE OF ICON
+                        font_size: 30
+                        pos_hint: {"center_x": 0.5, "center_y": 0.5}
+                    
+                    MDLabel:
+                        text: 'Group'
+                        color: "white"
+                        font_size: 10
+                        halign: 'center'
+            Widget:
+                size_hint_y: None
+                height: dp(10)  
+
+            # MDScrollView:
+            #     do_scroll_x: False
+            #CREATE IMAGE PROMO
+            #-------------------------------------------------- image Promo
+            MDBoxLayout:
+                size_hint_y: 0.9
+                padding: 10
+                spacing: 10
+                MDBoxLayout:
+                    radius: 20
+                    md_bg_color:"#ccc5c3"
+                    size_hint_x:  1.6
+                    padding: 0
+                    clip: True
+
+                    #CREATE IMAGE
+                    FitImage:
+                        source: "images/1.jpg"
+                        radius: [dp(20), dp(20), dp(20), dp(20)]
+            # #-------------------------------------------------- image Promo
+            # MDBoxLayout:
+            #     size_hint_y: 0.9
+            #     padding: 10
+            #     spacing: 10
+            #     MDBoxLayout:
+            #         radius: 20
+            #         md_bg_color:"#EE4C2E"
+            #         size_hint_x:  1.6
+            #         padding: 0
+            #         clip: True
+
+            #         #CREATE IMAGE
+            #         FitImage:
+            #             source: "images/1.jpg"
+            #             radius: [dp(20), dp(20), dp(20), dp(20)]            
+
+            
+
+
