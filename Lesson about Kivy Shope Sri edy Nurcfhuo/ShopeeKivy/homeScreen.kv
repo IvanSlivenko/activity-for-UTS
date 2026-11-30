@@ -301,40 +301,40 @@
 
 
 #------------------------------------------------------------------------------- promo cards Custome
-            MDScrollView:
-                do_scroll_y: False
-                do_scroll_x: True
-            #-------------------------------------------------------    
-                MDBoxLayout:
-                    orientation: "horizontal"
-                    adaptive_width: True
-                    size_hint_y: 1
-                    spacing: dp(10)
-                    padding: dp(10)
+            # MDScrollView:
+            #     do_scroll_y: False
+            #     do_scroll_x: True
+            # #-------------------------------------------------------    
+            #     MDBoxLayout:
+            #         orientation: "horizontal"
+            #         adaptive_width: True
+            #         size_hint_y: 1
+            #         spacing: dp(10)
+            #         padding: dp(10)
 
-                    # PROMO IMAGE 1
-                    MDBoxLayout:
-                        size_hint_x: None
-                        width: dp(280)
-                        radius: 20
-                        md_bg_color: "#EE4C2E"
-                        clip: True
-                    #-----------------------------------------------
-                        FitImage:
-                            source: "images/1.jpg"
-                            radius: [dp(20), dp(20), dp(20), dp(20)]
+            #         # PROMO IMAGE 1
+            #         MDBoxLayout:
+            #             size_hint_x: None
+            #             width: dp(280)
+            #             radius: 20
+            #             md_bg_color: "#EE4C2E"
+            #             clip: True
+            #         #-----------------------------------------------
+            #             FitImage:
+            #                 source: "images/1.jpg"
+            #                 radius: [dp(20), dp(20), dp(20), dp(20)]
 
-                    # PROMO IMAGE 2
-                    MDBoxLayout:
-                        size_hint_x: None
-                        width: dp(280)
-                        radius: 20
-                        md_bg_color: "#ccc5c3"
-                        clip: True
+            #         # PROMO IMAGE 2
+            #         MDBoxLayout:
+            #             size_hint_x: None
+            #             width: dp(280)
+            #             radius: 20
+            #             md_bg_color: "#ccc5c3"
+            #             clip: True
 
-                        FitImage:
-                            source: "images/1.jpg"
-                            radius: [dp(20), dp(20), dp(20), dp(20)]          
+            #             FitImage:
+            #                 source: "images/1.jpg"
+            #                 radius: [dp(20), dp(20), dp(20), dp(20)]          
 
             #CREATE FLASH SALE TEXT
             MDBoxLayout:
@@ -342,6 +342,24 @@
                 MDIcon:
                     icon: "flash"
                     font_size: 40
+                    color: "orange"
+                    pos_hint: {"center_y": 0.5}
 
+                MDLabel:
+                    text: 'Flash sale'
+                    fint_size: 20
+                    color: "orange"
+                    bold: True
+                    # font_style: "H6"
+
+                MDBoxLayout:
+                    padding: 10
+                    MDLabel:
+                        text: "Lihat semua"
+                        color: "gray"
+                        halign: 'right'
+
+            #CREATE HORIZONTAL SCROLL
+            
                     
 
