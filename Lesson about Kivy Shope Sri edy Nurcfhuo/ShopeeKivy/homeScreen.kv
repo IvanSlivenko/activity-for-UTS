@@ -5,7 +5,7 @@
     MDScrollView:
         MDBoxLayout:
             orientation: 'vertical'
-            size_hint_y: 0.9
+            size_hint_y: 1.2
 
             #------------------------------------------------------- Header   
             MDBoxLayout:
@@ -268,11 +268,43 @@
             Widget:
                 size_hint_y: None
                 height: dp(10)  
-#------------------------------------------------------------------------------- promo cards
+
+#-------------------------------------------------------------------------------
+            MDBoxLayout:
+                size_hint_y: 0.9
+                spacing: dp(10)
+                padding: dp(10)
+
+                # PROMO IMAGE 1
+                MDBoxLayout:
+                    radius: 20
+                    md_bg_color: "#EE4C2E"
+                    size_hint_x: 1.6
+                    padding: 0
+
+                    #AND CREATE IMAGE
+                    FitImage:
+                        source: "images/1.jpg"
+                        radius: [dp(20), dp(20), dp(20), dp(20)]
+
+                # PROMO IMAGE 2
+                MDBoxLayout:
+                    radius: 20
+                    md_bg_color: "#EE4C2E"
+                    # size_hint_x: 1.6
+                    padding: 0
+
+                    #AND CREATE IMAGE
+                    FitImage:
+                        source: "images/1.jpg"
+                        radius: [dp(20), dp(20), dp(20), dp(20)]
+
+
+#------------------------------------------------------------------------------- promo cards Custome
             MDScrollView:
                 do_scroll_y: False
                 do_scroll_x: True
-
+            #-------------------------------------------------------    
                 MDBoxLayout:
                     orientation: "horizontal"
                     adaptive_width: True
@@ -285,9 +317,9 @@
                         size_hint_x: None
                         width: dp(280)
                         radius: 20
-                        md_bg_color: "#ccc5c3"
+                        md_bg_color: "#EE4C2E"
                         clip: True
-
+                    #-----------------------------------------------
                         FitImage:
                             source: "images/1.jpg"
                             radius: [dp(20), dp(20), dp(20), dp(20)]
@@ -304,6 +336,12 @@
                             source: "images/1.jpg"
                             radius: [dp(20), dp(20), dp(20), dp(20)]          
 
-            
+            #CREATE FLASH SALE TEXT
+            MDBoxLayout:
+                size_hint_y: 0.3
+                MDIcon:
+                    icon: "flash"
+                    font_size: 40
 
+                    
 
