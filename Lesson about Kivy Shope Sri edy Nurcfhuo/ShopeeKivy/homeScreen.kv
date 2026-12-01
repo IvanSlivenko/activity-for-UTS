@@ -6,6 +6,7 @@
         MDBoxLayout:
             orientation: 'vertical'
             size_hint_y: 1.6
+            
 
             #------------------------------------------------------- Header   
             MDBoxLayout:
@@ -64,6 +65,8 @@
                 do_scroll_y: False
                 MDBoxLayout:
                     size_hint_x: 4
+                    # padding: 1
+                    spacing: dp(1)
                     FitImage:
                         source: "images/1.jpg"
 
@@ -133,6 +136,7 @@
                             halign: 'center'
             
 #------------------------------------------------------------------------------- icon sectors
+
             MDBoxLayout:
                 size_hint_y: 0.4
                 padding: 5
@@ -269,7 +273,7 @@
                 size_hint_y: None
                 height: dp(10)  
 
-#-------------------------------------------------------------------------------
+#------------------------------------------------------------------------------- Promo sector
             MDBoxLayout:
                 size_hint_y: 0.9
                 spacing: dp(10)
@@ -300,41 +304,6 @@
                         radius: [dp(20), dp(20), dp(20), dp(20)]
 
 
-#------------------------------------------------------------------------------- promo cards Custome
-            # MDScrollView:
-            #     do_scroll_y: False
-            #     do_scroll_x: True
-            # #-------------------------------------------------------    
-            #     MDBoxLayout:
-            #         orientation: "horizontal"
-            #         adaptive_width: True
-            #         size_hint_y: 1
-            #         spacing: dp(10)
-            #         padding: dp(10)
-
-            #         # PROMO IMAGE 1
-            #         MDBoxLayout:
-            #             size_hint_x: None
-            #             width: dp(280)
-            #             radius: 20
-            #             md_bg_color: "#EE4C2E"
-            #             clip: True
-            #         #-----------------------------------------------
-            #             FitImage:
-            #                 source: "images/1.jpg"
-            #                 radius: [dp(20), dp(20), dp(20), dp(20)]
-
-            #         # PROMO IMAGE 2
-            #         MDBoxLayout:
-            #             size_hint_x: None
-            #             width: dp(280)
-            #             radius: 20
-            #             md_bg_color: "#ccc5c3"
-            #             clip: True
-
-            #             FitImage:
-            #                 source: "images/1.jpg"
-            #                 radius: [dp(20), dp(20), dp(20), dp(20)]          
 
             #CREATE FLASH SALE TEXT
             MDBoxLayout:
@@ -347,7 +316,7 @@
 
                 MDLabel:
                     text: 'Flash sale'
-                    fint_size: 20
+                    font_size: dp(20)
                     color: "orange"
                     bold: True
                     # font_style: "H6"
@@ -363,57 +332,70 @@
             MDScrollView:
                 do_scroll_y: False
                 do_scroll_x: True
-                # orientation: 'horizontal'
+                orientation: 'horizontal'
 
                 MDBoxLayout:
+                    orientation: 'horizontal'
                     size_hint_x: 1.5
                     size_hint_y: 1
-                    orientation: 'horizontal'
-                    #--------------------------------------------------------------- card 1 Level   
+                    
+                    spacing: dp(10)
+                    
+                    
+                    #----------------------------------------------------------- card 1 Level   
                     MDCard:
                         size_hint_x: 0.3
                         elevation: 30
+                        padding: [0, dp(5), 0, 0]
+                        radius: [0, 20, 0, 0]
                         #CREATE SHADOW OF TOU CARD
                         MDBoxLayout:
                             orientation: 'vertical'
 
                             FitImage:
                                 source: "images/7.jpg"
-                                size_hint_x: 0.8
-                                size_hint_y: 1.5
+                                radius: [0, 20, 0, 0]
+                                size_hint_x: 0.95
+                                size_hint_y: 2.5
                                 pos_hint: {"center_x": 0.5, "center_y": 0.47}
 
                                 #CREATE PRICE TEXT OF PRODUCT
                             MDLabel:
-                                text:"$ 20"
+                                text: "$ 20"
                                 color: "orange"
-                                font_size: 30
-                                halign: 'center'
-                                pos_hint: {'center_x': 0.5,'center_y': 0.97}
+                                font_size: dp(50)
+                                halign: "center"
                                 bold: True
+                                size_hint_y: None
+                                height: dp(50) 
 
 
-                #--------------------------------------------------------------- card  2 Level  
-                            MDCard:
-                                size_hint_x: 0.3
-                                elevation: 30
-                                #CREATE SHADOW OF TOU CARD
-                                MDBoxLayout:
-                                    orientation: 'vertical'
+                #--------------------------------------------------------------- card 2 Level  
+                    MDCard:
+                        size_hint_x: 0.3
+                        elevation: 30
+                        padding: [0, dp(5), 0, 0]
+                        radius: [0, 20, 0, 0]
+                        #CREATE SHADOW OF TOU CARD
+                        MDBoxLayout:
+                            orientation: 'vertical'
 
-                                    FitImage:
-                                        source: "images/7.jpg"
-                                        size_hint_x: 0.8
-                                        size_hint_y: 1.5
-                                        pos_hint: {"center_x": 0.5, "center_y": 0.47}
+                            FitImage:
+                                source: "images/7.jpg"
+                                radius: [0, 20, 0, 0]
+                                size_hint_x: 0.95
+                                size_hint_y: 2.5
+                                pos_hint: {"center_x": 0.5, "center_y": 0.47}
 
-                                        #CREATE PRICE TEXT OF PRODUCT
-                                        MDLabel:
-                                            text:"$ 20"
-                                            color: "orange"
-                                            font_size: 30
-                                            halign: 'center'
-                                            pos_hint: {'center_x': 0.5,'center_y': 0.97}
-                                            bold: True      
+                                #CREATE PRICE TEXT OF PRODUCT
+                            MDLabel:
+                                text: "$ 20"
+                                color: "orange"
+                                font_size: dp(30)
+                                halign: "center"
+                                bold: True
+                                size_hint_y: None
+                                height: dp(50)     
                     
-
+                       
+                

@@ -1,0 +1,19 @@
+<IconCard>:
+    orientation: "vertical"
+    spacing: dp(1)
+    size_hint_x: 1
+
+    MDIcon:
+        icon: root.icon
+        theme_icon_color: "Custom"
+        icon_color: root.icon_color
+        font_size: dp(30)
+        pos_hint: {"center_x": 0.5}
+
+    MDLabel:
+        text: root.text
+        theme_text_color: "Custom"
+        text_color: "white"
+        font_size: dp(9)
+        halign: "center"
+        valign: "center"

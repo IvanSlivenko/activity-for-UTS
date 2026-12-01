@@ -1,0 +1,319 @@
+
+<HomeScreen>:
+    
+    MDScrollView:
+        do_scroll_x: False
+        do_scroll_y: True
+        bar_width: dp(3)
+        scroll_type: ["bars", "content"]
+
+        MDBoxLayout:
+            orientation: "vertical"
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: dp(8)
+            padding: [dp(5), dp(5), dp(5), dp(15)]
+
+            # -----------------------------------------
+            # 1. HEADER / SEARCH
+            SearchHeader:
+            # -----------------------------------------
+            # 2. IMAGE CAROUSEL
+            MDScrollView:
+                do_scroll_x: True
+                do_scroll_y: False
+                size_hint_y: None
+                height: dp(180)
+                bar_width: dp(3)
+                scroll_type: ["bars", "content"]
+
+                MDBoxLayout:
+                    orientation: "horizontal"
+                    size_hint_x: None
+                    size_hint_y: None
+                    width: self.minimum_width
+                    height: dp(180)
+                    spacing: dp(5)
+
+                    FitImage:
+                        source: "images/1.jpg"
+                        size_hint_x: None
+                        size_hint_y: None
+                        width: dp(300)
+                        height: dp(180)
+
+                    FitImage:
+                        source: "images/2.jpg"
+                        size_hint_x: None
+                        size_hint_y: None
+                        width: dp(300)
+                        height: dp(180)
+
+                    FitImage:
+                        source: "images/3.jpg"
+                        size_hint_x: None
+                        size_hint_y: None
+                        width: dp(300)
+                        height: dp(180)
+
+                    FitImage:
+                        source: "images/4.jpg"
+                        size_hint_x: None
+                        size_hint_y: None
+                        width: dp(300)
+                        height: dp(180)
+
+                    FitImage:
+                        source: "images/5.jpg"
+                        size_hint_x: None
+                        size_hint_y: None
+                        width: dp(300)
+                        height: dp(180)
+
+            # -----------------------------------------
+            # 3. BALANCE / QR CODE / COINS
+
+            MDBoxLayout:
+                orientation: "horizontal"
+                size_hint_y: None
+                height: dp(100)
+                padding: dp(10)
+                spacing: dp(10)
+
+                # QR CODE
+                MDCard:
+                    size_hint_x: 0.7
+                    radius: dp(15)
+                    elevation: 2
+
+                    MDAnchorLayout:
+                        anchor_x: "center"
+                        anchor_y: "center"
+
+                        MDIcon:
+                            icon: "qrcode"
+                            font_size: dp(40)
+
+                # BALANCE
+                MDCard:
+                    size_hint_x: 1
+                    radius: dp(15)
+                    elevation: 2
+
+                    MDBoxLayout:
+                        orientation: "horizontal"
+                        padding: dp(10)
+                        spacing: dp(5)
+
+                        MDIcon:
+                            icon: "wallet-outline"
+                            theme_icon_color: "Custom"
+                            icon_color: "green"
+                            font_size: dp(28)
+
+                        MDLabel:
+                            text: "$ 100"
+                            halign: "center"
+                            valign: "center"
+
+                # COINS
+                MDCard:
+                    size_hint_x: 1
+                    radius: dp(15)
+                    elevation: 2
+
+                    MDBoxLayout:
+                        orientation: "horizontal"
+                        padding: dp(10)
+                        spacing: dp(5)
+
+                        MDIcon:
+                            icon: "hand-coin"
+                            theme_icon_color: "Custom"
+                            icon_color: "orange"
+                            font_size: dp(28)
+
+                        MDLabel:
+                            text: "1 coin"
+                            halign: "center"
+                            valign: "center"
+
+            # -----------------------------------------
+            # 4. ICON CATEGORIES
+            MDScrollView:
+                do_scroll_x: True
+                do_scroll_y: False
+                size_hint_y: None
+                height: dp(95)
+                bar_width: dp(3)
+                scroll_type: ["bars", "content"]
+
+                MDBoxLayout:
+                    orientation: "horizontal"
+                    size_hint_x: None
+                    size_hint_y: None
+                    width: self.minimum_width
+                    height: dp(85)
+                    padding: dp(5)
+                    spacing: dp(2)
+
+                    IconCard:
+                        icon: "store-outline"
+                        icon_color: "#D1553E"
+                        text: "Home\nstore"
+                        size_hint_x: None
+                        width: dp(65)
+
+                    IconCard:
+                        icon: "apps"
+                        icon_color: "#19d1c2"
+                        text: "Apps"
+                        size_hint_x: None
+                        width: dp(65)
+
+                    IconCard:
+                        icon: "basket"
+                        icon_color: "#C9151C"
+                        text: "Shop"
+                        size_hint_x: None
+                        width: dp(65)
+
+                    IconCard:
+                        icon: "cart-outline"
+                        icon_color: "#C9151C"
+                        text: "Basket"
+                        size_hint_x: None
+                        width: dp(65)
+
+                    IconCard:
+                        icon: "hanger"
+                        icon_color: "#449ED0"
+                        text: "Clothes"
+                        size_hint_x: None
+                        width: dp(65)
+
+                    IconCard:
+                        icon: "account-group"
+                        icon_color: "#e0b013"
+                        text: "Group"
+                        size_hint_x: None
+                        width: dp(65)
+
+                    IconCard:
+                        icon: "account-group"
+                        icon_color: "#e0b013"
+                        text: "Group"
+                        size_hint_x: None
+                        width: dp(65)
+
+            # -----------------------------------------
+            # 5. PROMO CARDS
+            MDScrollView:
+                do_scroll_x: True
+                do_scroll_y: False
+                size_hint_y: None
+                height: dp(160)
+                bar_width: dp(3)
+                scroll_type: ["bars", "content"]
+
+                MDBoxLayout:
+                    orientation: "horizontal"
+                    size_hint_x: None
+                    size_hint_y: None
+                    width: self.minimum_width
+                    height: dp(140)
+                    spacing: dp(10)
+                    padding: dp(10)
+
+                    PromoCard:
+                        image_source: "images/1.jpg"
+                        size_hint_x: None
+                        width: dp(250)
+
+                    PromoCard:
+                        image_source: "images/2.jpg"
+                        size_hint_x: None
+                        width: dp(180)
+
+                    PromoCard:
+                        image_source: "images/3.jpg"
+                        size_hint_x: None
+                        width: dp(180)
+
+            # -----------------------------------------
+            # 6. FLASH SALE HEADER
+            MDBoxLayout:
+                orientation: "horizontal"
+                size_hint_y: None
+                height: dp(50)
+                spacing: dp(5)
+
+                MDIcon:
+                    icon: "flash"
+                    theme_icon_color: "Custom"
+                    icon_color: "orange"
+                    font_size: dp(35)
+                    size_hint_x: None
+                    width: dp(45)
+
+                MDLabel:
+                    text: "Flash sale"
+                    font_size: dp(20)
+                    theme_text_color: "Custom"
+                    text_color: "orange"
+                    bold: True
+
+                MDBoxLayout:
+                    size_hint_x: None
+                    width: dp(110)
+                    padding: dp(5)
+
+                    MDLabel:
+                        text: "Lihat semua"
+                        theme_text_color: "Custom"
+                        text_color: "gray"
+                        halign: "right"
+
+            # -----------------------------------------
+            # 7. PRODUCTS
+            MDScrollView:
+                do_scroll_x: True
+                do_scroll_y: False
+                size_hint_y: None
+                height: dp(240)
+                bar_width: dp(3)
+                scroll_type: ["bars", "content"]
+
+                MDBoxLayout:
+                    orientation: "horizontal"
+                    size_hint_x: None
+                    size_hint_y: None
+                    width: self.minimum_width
+                    height: dp(230)
+                    spacing: dp(10)
+                    padding: dp(5)
+
+                    ProductCard:
+                        image_source: "images/7.jpg"
+                        price: "$ 20"
+                        size_hint_x: None
+                        width: dp(150)
+
+                    ProductCard:
+                        image_source: "images/7.jpg"
+                        price: "$ 20"
+                        size_hint_x: None
+                        width: dp(150)
+
+                    ProductCard:
+                        image_source: "images/7.jpg"
+                        price: "$ 20"
+                        size_hint_x: None
+                        width: dp(150)
+
+                    ProductCard:
+                        image_source: "images/7.jpg"
+                        price: "$ 20"
+                        size_hint_x: None
+                        width: dp(150)
+          

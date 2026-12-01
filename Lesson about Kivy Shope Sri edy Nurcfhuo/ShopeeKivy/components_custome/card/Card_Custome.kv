@@ -1,0 +1,24 @@
+<ProductCard>:
+    size_hint: None, None
+    size: dp(150), dp(200)
+
+    elevation: 30
+    padding: [0, dp(5), 0, 0]
+    radius: [0, 20, 0, 0]
+
+    MDBoxLayout:
+        orientation: "vertical"
+
+        FitImage:
+            source: root.image_source
+            radius: [0, 20, 0, 0]
+            size_hint_y: 2.5
+
+        MDLabel:
+            text: root.price
+            color: "orange"
+            font_size: dp(30)
+            halign: "center"
+            bold: True
+            size_hint_y: None
+            height: dp(50)
