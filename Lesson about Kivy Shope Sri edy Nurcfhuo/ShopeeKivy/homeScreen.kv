@@ -5,7 +5,7 @@
     MDScrollView:
         MDBoxLayout:
             orientation: 'vertical'
-            size_hint_y: 1.2
+            size_hint_y: 1.6
 
             #------------------------------------------------------- Header   
             MDBoxLayout:
@@ -360,6 +360,60 @@
                         halign: 'right'
 
             #CREATE HORIZONTAL SCROLL
-            
+            MDScrollView:
+                do_scroll_y: False
+                do_scroll_x: True
+                # orientation: 'horizontal'
+
+                MDBoxLayout:
+                    size_hint_x: 1.5
+                    size_hint_y: 1
+                    orientation: 'horizontal'
+                    #--------------------------------------------------------------- card 1 Level   
+                    MDCard:
+                        size_hint_x: 0.3
+                        elevation: 30
+                        #CREATE SHADOW OF TOU CARD
+                        MDBoxLayout:
+                            orientation: 'vertical'
+
+                            FitImage:
+                                source: "images/7.jpg"
+                                size_hint_x: 0.8
+                                size_hint_y: 1.5
+                                pos_hint: {"center_x": 0.5, "center_y": 0.47}
+
+                                #CREATE PRICE TEXT OF PRODUCT
+                            MDLabel:
+                                text:"$ 20"
+                                color: "orange"
+                                font_size: 30
+                                halign: 'center'
+                                pos_hint: {'center_x': 0.5,'center_y': 0.97}
+                                bold: True
+
+
+                #--------------------------------------------------------------- card  2 Level  
+                            MDCard:
+                                size_hint_x: 0.3
+                                elevation: 30
+                                #CREATE SHADOW OF TOU CARD
+                                MDBoxLayout:
+                                    orientation: 'vertical'
+
+                                    FitImage:
+                                        source: "images/7.jpg"
+                                        size_hint_x: 0.8
+                                        size_hint_y: 1.5
+                                        pos_hint: {"center_x": 0.5, "center_y": 0.47}
+
+                                        #CREATE PRICE TEXT OF PRODUCT
+                                        MDLabel:
+                                            text:"$ 20"
+                                            color: "orange"
+                                            font_size: 30
+                                            halign: 'center'
+                                            pos_hint: {'center_x': 0.5,'center_y': 0.97}
+                                            bold: True      
                     
 
