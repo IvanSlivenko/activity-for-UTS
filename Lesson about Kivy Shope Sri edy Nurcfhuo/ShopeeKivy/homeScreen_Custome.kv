@@ -1,4 +1,3 @@
-
 <HomeScreen>:
     
     MDScrollView:
@@ -280,7 +279,7 @@
                 do_scroll_x: True
                 do_scroll_y: False
                 size_hint_y: None
-                height: dp(240)
+                height: dp(270)
                 bar_width: dp(3)
                 scroll_type: ["bars", "content"]
 
@@ -289,9 +288,11 @@
                     size_hint_x: None
                     size_hint_y: None
                     width: self.minimum_width
-                    height: dp(230)
+                    # height: dp(230)
+                    height: dp(270)
                     spacing: dp(10)
-                    padding: dp(5)
+                    # padding: [left, top, right, bottom]
+                    padding: [dp(5), dp(5), dp(5), dp(70)]
 
                     ProductCard:
                         image_source: "images/7.jpg"
@@ -316,4 +317,17 @@
                         price: "$ 20"
                         size_hint_x: None
                         width: dp(150)
-          
+            
+
+
+
+    CustomBottomBar:
+        MDFabBottomAppBarButton:
+            icon: "plus"
+            style: "standard"
+            radius: [self.height / 2,]
+            theme_bg_color: "Custom"
+            md_bg_color: "#615e69"
+            theme_icon_color: "Custom"
+            icon_color: "white"  
+        

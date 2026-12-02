@@ -1,3 +1,8 @@
+#:import MDActionBottomAppBarButton kivymd.uix.appbar.MDActionBottomAppBarButton
+
+
+    
+
 <HomeScreen>:
     # MDBoxLayout:
     #     MDLabel:
@@ -397,5 +402,35 @@
                                 size_hint_y: None
                                 height: dp(50)     
                     
-                       
-                
+            #CREATE SPACE BOTTOM
+            MDBoxLayout:
+                orientation: 'vertical'
+                size_hint_y: 0.9
+
+
+
+            # NOW LAST CREATE BOTTOM BAR           
+    MDBottomAppBar:
+        theme_bg_color: "Custom"
+        md_bg_color: "orange"
+        
+
+        action_items:
+            [
+            MDActionBottomAppBarButton(icon="home"),
+            MDActionBottomAppBarButton(icon="account"),
+            MDActionBottomAppBarButton(icon="shopping-search"),
+            MDActionBottomAppBarButton(icon="account-circle"),
+            ]
+    
+      
+           
+
+        MDFabBottomAppBarButton:
+            icon: "plus"
+            style: "standard"
+            radius: [self.height / 2,]
+            theme_bg_color: "Custom"
+            md_bg_color: "#615e69"
+            theme_icon_color: "Custom"
+            icon_color: "white"
