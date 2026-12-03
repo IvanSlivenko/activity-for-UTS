@@ -322,12 +322,33 @@
 
 
     CustomBottomBar:
-        MDFabBottomAppBarButton:
-            icon: "plus"
-            style: "standard"
-            radius: [self.height / 2,]
-            theme_bg_color: "Custom"
-            md_bg_color: "#615e69"
-            theme_icon_color: "Custom"
-            icon_color: "white"  
+        size_hint_y: None
+        height: dp(70)
+        theme_bg_color: "Custom"
+        md_bg_color: "orange"
+
+        MDBoxLayout:
+            orientation: "horizontal"
+            size_hint: None, None
+            size: self.minimum_size
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}
+            spacing: dp(15)
+
+            WhiteBottomButton:
+                icon: "home"
+
+            WhiteBottomButton:
+                icon: "account"
+            
+            CenterBottomButton:
+                icon: "plus" 
+
+            WhiteBottomButton:
+                icon: "shopping-search"
+
+            WhiteBottomButton:
+                icon: "account-circle"       
+
+
+
         

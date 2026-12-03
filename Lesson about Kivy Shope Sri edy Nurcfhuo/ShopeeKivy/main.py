@@ -9,6 +9,10 @@ from components_custome.icon_card.icon_card import IconCard
 from components_custome.header.search_header import SearchHeader
 from components_custome.promo_card.promo_card import PromoCard
 from components_custome.bottom_bar.bottom_bar import CustomBottomBar
+from components_custome.bottom_button.bottom_button import (
+    WhiteBottomButton,
+    CenterBottomButton
+)
 
 
 
@@ -22,7 +26,9 @@ Builder.load_file("components_custome/card/Card_Custome.kv")
 Builder.load_file("components_custome/icon_card/icon_card.kv")
 Builder.load_file("components_custome/header/search_header.kv")
 Builder.load_file("components_custome/promo_card/promo_card.kv")
+Builder.load_file("components_custome/bottom_button/BottomButton_Custome.kv")
 Builder.load_file("components_custome/bottom_bar/bottom_bar.kv")
+
 
 
 Builder.load_file("homeScreen_Custome.kv")

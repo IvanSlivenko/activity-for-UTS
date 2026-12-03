@@ -13,7 +13,7 @@ import traceback
 class SearchHeader(MDBoxLayout):
 
     def __init__(self, **kwargs):
-        print("\n========== SEARCH HEADER CREATED ==========")
-        traceback.print_stack(limit=12)
+        # print("\n========== SEARCH HEADER CREATED ==========")
+        # traceback.print_stack(limit=12)
 
         super().__init__(**kwargs)
