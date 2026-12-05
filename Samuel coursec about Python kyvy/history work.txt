@@ -1,0 +1,12 @@
+----------------------------------------------------- create virtual space
+python -m venv .venv
+------------------------------
+
+
+----------------------------------------------------- activation virtual space
+source .venv/Scripts/activate
+-------------------------------
+
+pip install kivy kivymd
+
+pip install kvhot
