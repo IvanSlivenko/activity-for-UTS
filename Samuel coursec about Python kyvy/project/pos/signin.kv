@@ -1,19 +1,46 @@
+#:import get_color_from_hex kivy.utils.get_color_from_hex
+<FlatButton@ButtonBehavior+Label>
+    font_size: 16
+
 <SigninWindow>:
+    id: main_win
     orientation: 'vertical'
     spacing: 10
+    space_x: self.size[0]/3
+    #----------------------------------------------------- background total
+    canvas.before:
+        Color:
+            rgba: get_color_from_hex("#e0dddd")
+        Rectangle:
+            size: self.size
+            pos: self.pos    
+
+            
+
 
 #region Header
     BoxLayout:
+        
         size_hint_y: None
         height: 50
         orientation: 'horizontal'
-        
+
+        #----------------------------------------------------- background header
+        canvas.before:
+            Color:
+                rgba: get_color_from_hex("#5e3534")
+            Rectangle:
+                size: self.size
+                pos: self.pos 
+         
+
         Label:
             text: 'Access Control'
+            # color: "#525151"
             bold: True
             size_hint_x: 0.9
 
-        Button:
+        FlatButton:
             text: "x"
             size_hint_x: 0.1
 
@@ -22,15 +49,54 @@
 #region main
     BoxLayout:
         orientation: 'vertical'
-        spacing: 10
-        TextInput:
-            hint_text: "Username"
+        padding: main_win.space_x, 10
+        # spacing: 20
+        BoxLayout:
+            orientation: 'vertical'
+            spacing: 10
+            size_hint_y: None
+            height: 80
+            TextInput:
+                hint_text: "Username"
+                multiline: False
+                
+                foreground_color: get_color_from_hex("#1b1a1a")
+                hint_text_color: get_color_from_hex("#5e3534")
+                background_color: get_color_from_hex("#ffffff")
+                cursor_color: get_color_from_hex("#5e3534")
+                # selection_color: get_color_from_hex("#f8e007")
 
-        TextInput:
-            hint_text: "Password"
+                
 
-    Button:
-        text: 'Sign In'
+            TextInput:
+                hint_text: "Password"
+                multiline: False
+                radius: 5
+                
+                foreground_color: get_color_from_hex("#1b1a1a")
+                hint_text_color: get_color_from_hex("#5e3534")
+                background_color: get_color_from_hex("#ffffff")
+                cursor_color: get_color_from_hex("#5e3534")
+                # selection_color: get_color_from_hex("#f8e007")
+
+                
+
+        Label:
+            id: sp
+            size_hint_y: None
+            height: 40
+            
+        Button:
+            text: 'Sign In'
+            multiline: False
+            size_hint_y: None
+            height: 40
+            background_color: get_color_from_hex("#5e3534")
+            background_normal: ""
+
+        Label:
+            id: sp_2
+            
             
 
 #endregion
