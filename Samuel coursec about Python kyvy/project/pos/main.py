@@ -6,7 +6,14 @@ from kivy.uix.boxlayout import BoxLayout
 #endregion
 
 class SigninWindow(BoxLayout):
-    pass
+    def __init__(self, **kwargs):
+        super().__init__(**kwargs)
+
+    def validate_user(self):
+        user = self.ids.username_field
+        pwd = self.ids.pwd_field
+
+
 
 class SigninApp(App):
     

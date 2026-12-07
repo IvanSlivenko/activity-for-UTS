@@ -57,8 +57,11 @@
             size_hint_y: None
             height: 80
             TextInput:
+                id: username_field
                 hint_text: "Username"
                 multiline: False
+                focus: True
+                on_text_validate: pwd_field.focus = True
                 
                 foreground_color: get_color_from_hex("#1b1a1a")
                 hint_text_color: get_color_from_hex("#5e3534")
@@ -69,9 +72,11 @@
                 
 
             TextInput:
+                id: pwd_field
                 hint_text: "Password"
                 multiline: False
-                radius: 5
+                password: True
+                on_text_validate: root.validate_user()
                 
                 foreground_color: get_color_from_hex("#1b1a1a")
                 hint_text_color: get_color_from_hex("#5e3534")
@@ -93,6 +98,7 @@
             height: 40
             background_color: get_color_from_hex("#5e3534")
             background_normal: ""
+            on_release: root.validate_user()
 
         Label:
             id: sp_2
