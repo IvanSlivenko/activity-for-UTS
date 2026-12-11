@@ -13,6 +13,14 @@ class SigninWindow(BoxLayout):
         user = self.ids.username_field
         pwd = self.ids.pwd_field
 
+        uname = user.text
+        passw = pwd.text
+
+        if uname == "" or passw == "":
+            print("username and/or password required")
+        else:
+            if uname == "admin" and passw == "admin":
+                print("Logged In successfully")
 
 
 class SigninApp(App):

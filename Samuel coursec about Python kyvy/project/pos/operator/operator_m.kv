@@ -1,0 +1,32 @@
+from kivy.utils import get_color_from_hex
+<FlatButton>:
+    
+    
+<OperatorWindow>:
+    id: main_win
+    orientation: 'vertical'
+    canvas.before:
+        Color:
+            rgba: get_color_from_hex("#ffffff80")
+        Rectangle:     
+            size: self.size
+            pos: self.pos
+
+    BoxLayout:
+        id: header
+        size_hint_y: None
+        height: 40
+        Label:
+            text: 'SilverPOS System'
+            size_hint_x: 0.9
+            bold: True
+        Button:
+            id: loggedin_user
+            text: 'jdoe'
+
+
+
+
+
+                
+
