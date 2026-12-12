@@ -1,0 +1,68 @@
+# from kivy.utils import get_color_from_hex
+#:import get_color_from_hex kivy.utils.get_color_from_hex
+<FlatButton@ButtonBehavior+Label>:
+    font_size: 14
+
+<OperatorWindow>:
+    id: main_win
+    orientation: 'vertical'
+    canvas.before:
+        Color:
+            rgba: get_color_from_hex("#ffffff80")
+        Rectangle:     
+            size: self.size
+            pos: self.pos
+
+    BoxLayout:
+        id: header
+        size_hint_y: None
+        height: 40
+        canvas.before:
+            Color:
+                rgba: get_color_from_hex("#ffffff80")
+            Rectangle:     
+                size: self.size
+                pos: self.pos
+        Label:
+            text: 'SilverPOS System'
+            size_hint_x: 0.9
+            bold: True
+            color:  get_color_from_hex("#f1ededfd")
+        FlatButton:
+            id: loggedin_user
+            text: 'jdoe'
+    BoxLayout:
+        id: current
+        size_hint_y: None
+        height: 50
+        canvas.before:
+            Color:
+                rgba: get_color_from_hex("#ffffff80")
+            Rectangle:     
+                size: self.size
+                pos: self.pos
+        Button:
+            text: 'Current item:'
+            background_normal: ''
+            background_color:  get_color_from_hex("#ffffff80")
+            color:  get_color_from_hex("#18171780")
+            size_hint_x: 0.4
+        Button:
+            id: curr_product
+            text: 'Default product'
+            background_normal: ''
+            background_color:  get_color_from_hex("#ffffff80")
+            color:  get_color_from_hex("#18171780")
+        Button:
+            id: curr_price
+            text: '0.00'
+            background_normal: ''
+            background_color:  get_color_from_hex("#ffffff80")
+            color:  get_color_from_hex("#18171780")        
+            size_hint_x: 0.2
+
+
+
+
+                
+

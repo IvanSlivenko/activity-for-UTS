@@ -9,11 +9,11 @@ class OperatorWindow(BoxLayout):
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
 
-class OperatorApp(App):
+class OperationApp(App):
     def  build(self):
         return OperatorWindow()
 
 if __name__=="__main__":
-    oa = OperatorApp()
+    oa = OperationApp()
     oa.run()
            
