@@ -34,4 +34,22 @@ coment
 
   print(dynamicData);
   print('num $num');
+  // ---------------------------------------
+  var a = 15, b = 5;
+
+  print('+ : ${a + b}');
+  print('- : ${a - b}');
+  print('* : ${a * b}');
+  print('/ : ${(a / b).toInt()}');
+  print('~/ : ${a ~/ b}');
+  print('% : ${a % b}');
+
+  //----------------------------------------
+  var z = 15, s = 5;
+
+  if (z != s) {
+    print('ok');
+  } else {
+    print('else');
+  }
 }
