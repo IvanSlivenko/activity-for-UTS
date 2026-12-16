@@ -1,5 +1,6 @@
 var num = 0;
 var word = 'Hello';
+const nem = 10;
 
 void main() {
   //coment
@@ -32,4 +33,5 @@ coment
   dynamicData = false;
 
   print(dynamicData);
+  print('num $num');
 }
