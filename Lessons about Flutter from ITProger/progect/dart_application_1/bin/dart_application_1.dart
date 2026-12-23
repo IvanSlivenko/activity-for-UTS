@@ -186,4 +186,9 @@ void main() {
 
 // int sum_3(a, b) => a + b;
 
-class User {}
+class User {
+  String name;
+  int age;
+  bool isHappy;
+  List<String>
+}
