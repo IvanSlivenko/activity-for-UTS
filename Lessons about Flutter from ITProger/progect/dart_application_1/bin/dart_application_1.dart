@@ -174,6 +174,16 @@ void main() {
   // //----------------------------------------------------------------------------- sum_3
 
   //------------------------------------------------------ clases
+
+  var subject = User('Bob', 40, true, ['judo', 'programming']);
+  subject.info();
+
+  var subject_2 = User('John', 41, true, ['tenis', 'fitnes']);
+  subject_2.info();
+
+  // ..name = 'Bob'
+  // ..age = 40;
+  // print('${subject.name} ${subject.age} ${subject.hobbies}');
 }
 
 // void sum(a, b) {
@@ -190,5 +200,31 @@ class User {
   String name;
   int age;
   bool isHappy;
-  List<String>
+  List<String> hobbies;
+
+  //Constructor var 1
+  // User({
+  //   this.name = '',
+  //   this.age = 0,
+  //   this.isHappy = false,
+  //   this.hobbies = const [],
+  // });
+  //--------------------------
+
+  //Constructor var 2
+  User(this.name, this.age, this.isHappy, this.hobbies) {
+    this.name = name;
+    this.age = age;
+    this.isHappy = isHappy;
+    this.hobbies = hobbies;
+  }
+
+  void info() {
+    var happy = isHappy ? 'happy' : 'not happy';
+    print('User $name is $age years old. He is $happy. His hobbies:');
+    for (var el in hobbies) {
+      print(el);
+    }
+    print('--------------------------------------------------------------');
+  }
 }
